@@ -5,6 +5,7 @@
   "author": "Expo",
   "license": "MIT",
   "scripts": {
+    "dev": "yarn --cwd web install --no-lockfile && yarn --cwd web dev",
     "setup:docs": "./scripts/download-dependencies.sh",
     "setup:native": "./scripts/download-dependencies.sh && ./scripts/setup-react-android.sh",
     "postinstall": "yarn-deduplicate && yarn workspace @expo/cli prepare && patch-package && node ./tools/bin/expotools.js validate-workspace-dependencies",
